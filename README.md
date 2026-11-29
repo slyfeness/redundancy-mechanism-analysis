@@ -7,7 +7,7 @@ LedgerCredit 为长程工具调用轨迹构建逐步证据账本，用于分析�
 | Stage 划分、状态账本和早期冗余 Judge | [源码](src/redundancy_judge) · [接口](docs/interfaces.md) |
 | Ledger-GRPO、原生 token 映射与训练接入 | [使用说明](ledger-grpo/README.md) |
 | M2.2.2 建链、机制识别、两条信用分配路线 | [源码](m222/code) · [提示词与评分器](m222/reference) |
-| 理想链标注方法、C/K/R 评分和合成示例 | [理想链指南](docs/IDEAL_CHAIN.md) |
+| 项目实际使用的 10 条理想链、人工标注和 C/K/R 评分 | [脱敏逐步版](docs/ideal-chain/IDEAL_REFERENCE_10.md) · [标注与复核指南](docs/IDEAL_CHAIN.md) |
 | 开发集与 V31 验收结果 | [M2.2.2 报告](docs/M222_RESULTS.md) |
 
 当前流程先由 Q0 和 R0 拆解条件和角色，再用 T 解析工具意图、D 提取句级证据、Q 跟踪反应和押注、P 核查前提。G 独立标注证据与参考答案的关系。程序核对引用、更新账本并派生机制，路线 A/B 分别将这些机制投影到步级信用。M2.2.2 的 V 请求为零。
